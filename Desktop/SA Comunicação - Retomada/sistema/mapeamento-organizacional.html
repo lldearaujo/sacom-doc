@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mapeamento Organizacional - SA Comunicação</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body.doc-page {
+            background: #f5f7fb;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .doc-wrapper {
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 0 20px 40px;
+        }
+
+        .doc-hero {
+            background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+            color: #2c3e50;
+            padding: 28px 30px 34px;
+            border-radius: 14px;
+            box-shadow: 0 10px 24px rgba(0,0,0,0.18);
+            margin-bottom: 30px;
+        }
+
+        .doc-hero h1 {
+            font-size: 26px;
+            margin-bottom: 8px;
+        }
+
+        .doc-hero p {
+            font-size: 15px;
+            max-width: 720px;
+            line-height: 1.6;
+        }
+
+        .pill-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 16px;
+        }
+
+        .pill {
+            background: rgba(255,255,255,0.7);
+            border-radius: 999px;
+            padding: 5px 12px;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 2fr 3fr;
+            gap: 24px;
+            margin-bottom: 24px;
+        }
+
+        .card {
+            background: #fff;
+            border-radius: 10px;
+            padding: 18px 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+        }
+
+        .card h2 {
+            font-size: 18px;
+            margin-bottom: 10px;
+            color: #2c3e50;
+        }
+
+        .roles-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0,1fr));
+            gap: 16px;
+        }
+
+        .role-card {
+            background: #f8fafc;
+            border-radius: 8px;
+            padding: 10px 12px;
+            font-size: 13px;
+        }
+
+        .role-title {
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+
+        .role-text {
+            color: #566573;
+            line-height: 1.5;
+        }
+
+        .mini-title {
+            font-size: 13px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: #95a5a6;
+            margin: 10px 0 6px;
+        }
+
+        .chip-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .chip {
+            background: #ecf0f1;
+            border-radius: 999px;
+            padding: 4px 10px;
+            font-size: 12px;
+            color: #34495e;
+        }
+
+        @media (max-width: 960px) {
+            .grid-2,
+            .roles-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 720px) {
+            .grid-2,
+            .roles-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body class="doc-page">
+    <div class="doc-wrapper">
+        <section class="doc-hero">
+            <h1>Mapeamento Organizacional</h1>
+            <p>
+                Visão clara de quem faz o quê na SA Comunicação hoje e na expansão: funções,
+                responsabilidades, prioridades de contratação e caminhos de crescimento.
+            </p>
+            <div class="pill-row">
+                <span class="pill">Estrutura Atual</span>
+                <span class="pill">Expansão da Equipe</span>
+                <span class="pill">Cargos &amp; Responsabilidades</span>
+            </div>
+        </section>
+
+        <section class="grid-2">
+            <div class="card">
+                <h2>Estrutura Atual</h2>
+                <div class="mini-title">Equipe Comercial</div>
+                <p><strong>Vendedora</strong> + <strong>Auxiliar de Vendas</strong> – focados em gerar,
+                qualificar e fechar negócios.</p>
+
+                <div class="mini-title">Suporte Administrativo</div>
+                <p><strong>Escritório/Admin</strong> – contratos, financeiro, documentos e apoio geral.</p>
+
+                <div class="mini-title">Futuro Próximo</div>
+                <ul>
+                    <li>Gestor Comercial (quando a equipe crescer).</li>
+                    <li>Vendedor(a) adicional para novos territórios ou segmentos.</li>
+                    <li>Operador de Mídia conforme volume de instalações.</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h2>Funções-Chave</h2>
+                <div class="roles-grid">
+                    <div class="role-card">
+                        <div class="role-title">Gestor Comercial</div>
+                        <div class="role-text">
+                            Lidera o time de vendas, define metas, acompanha KPIs e apoia em
+                            negociações estratégicas.
+                        </div>
+                    </div>
+                    <div class="role-card">
+                        <div class="role-title">Analista de Marketing</div>
+                        <div class="role-text">
+                            Gera demanda (leads) via marketing digital, redes sociais, campanhas
+                            e materiais para o time comercial.
+                        </div>
+                    </div>
+                    <div class="role-card">
+                        <div class="role-title">Designer</div>
+                        <div class="role-text">
+                            Cria artes para OOH/DOOH, materiais comerciais e reforça a identidade
+                            visual da marca.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Prioridades de Contratação</h2>
+            <div class="mini-title">Curto Prazo</div>
+            <div class="chip-row" style="margin-bottom:10px;">
+                <span class="chip">Vendedor(a) adicional (quando a carteira encher).</span>
+                <span class="chip">Gestor Comercial (quando houver 3+ vendedores).</span>
+            </div>
+
+            <div class="mini-title">Médio Prazo</div>
+            <div class="chip-row" style="margin-bottom:10px;">
+                <span class="chip">Analista de Marketing para geração de leads.</span>
+                <span class="chip">Operador de Mídia dedicado.</span>
+            </div>
+
+            <div class="mini-title">Longo Prazo</div>
+            <div class="chip-row">
+                <span class="chip">Designer interno.</span>
+                <span class="chip">Atendente de Suporte ao Cliente.</span>
+                <span class="chip">Analista Financeiro.</span>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
+

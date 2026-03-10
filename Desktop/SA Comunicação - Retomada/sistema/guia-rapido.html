@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia Rápido de Uso - SA Comunicação</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body.doc-page {
+            background: #f5f7fb;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .doc-wrapper {
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 0 20px 40px;
+        }
+
+        .doc-hero {
+            background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);
+            color: #fff;
+            padding: 26px 30px 32px;
+            border-radius: 14px;
+            box-shadow: 0 10px 24px rgba(0,0,0,0.18);
+            margin-bottom: 30px;
+        }
+
+        .doc-hero h1 {
+            font-size: 26px;
+            margin-bottom: 8px;
+        }
+
+        .doc-hero p {
+            font-size: 15px;
+            max-width: 720px;
+            line-height: 1.6;
+        }
+
+        .pill-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 16px;
+        }
+
+        .pill {
+            background: rgba(255,255,255,0.2);
+            border-radius: 999px;
+            padding: 5px 12px;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+        }
+
+        .steps-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0,1fr));
+            gap: 18px;
+        }
+
+        .step-card {
+            background: #fff;
+            border-radius: 10px;
+            padding: 16px 18px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+        }
+
+        .step-number {
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: #95a5a6;
+            margin-bottom: 4px;
+        }
+
+        .step-title {
+            font-size: 16px;
+            font-weight: 600;
+            color: #2c3e50;
+            margin-bottom: 6px;
+        }
+
+        .step-card ul {
+            margin: 0;
+            padding-left: 18px;
+            font-size: 13px;
+            color: #566573;
+            line-height: 1.5;
+        }
+
+        @media (max-width: 960px) {
+            .steps-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 720px) {
+            .steps-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body class="doc-page">
+    <div class="doc-wrapper">
+        <section class="doc-hero">
+            <h1>Guia Rápido de Uso</h1>
+            <p>
+                Passo a passo enxuto para começar a usar o sistema de gestão de vendas, os documentos
+                e os checklists da SA Comunicação.
+            </p>
+            <div class="pill-row">
+                <span class="pill">Começo Rápido</span>
+                <span class="pill">Sistema Web</span>
+                <span class="pill">Templates</span>
+            </div>
+        </section>
+
+        <section class="steps-grid">
+            <div class="step-card">
+                <div class="step-number">Passo 1</div>
+                <div class="step-title">Abrir o Sistema</div>
+                <ul>
+                    <li>Abrir <strong>sistema/index.html</strong> no navegador.</li>
+                    <li>Informar a meta mensal de receita na primeira vez.</li>
+                    <li>Explorar o Dashboard, Leads, Clientes, Pipeline e Contratos.</li>
+                </ul>
+            </div>
+
+            <div class="step-card">
+                <div class="step-number">Passo 2</div>
+                <div class="step-title">Registrar o Funil</div>
+                <ul>
+                    <li>Criar novos <strong>leads</strong> conforme as prospecções.</li>
+                    <li>Atualizar o status (prospecção, qualificado, apresentação etc.).</li>
+                    <li>Converter em <strong>clientes</strong> e <strong>contratos</strong> após o fechamento.</li>
+                </ul>
+            </div>
+
+            <div class="step-card">
+                <div class="step-number">Passo 3</div>
+                <div class="step-title">Usar Documentos e Checklists</div>
+                <ul>
+                    <li>Acessar a aba <strong>Documentos</strong> no sistema.</li>
+                    <li>Abrir o <strong>Processo Comercial</strong> para entender o funil.</li>
+                    <li>Usar os checklists de Prospecção, Apresentação e Fechamento no dia a dia.</li>
+                </ul>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
+

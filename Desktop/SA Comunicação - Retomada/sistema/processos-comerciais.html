@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Processos Comerciais - SA Comunicação</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body.process-page {
+            background: #f5f7fb;
+        }
+
+        .process-wrapper {
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 20px;
+        }
+
+        .process-hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #fff;
+            padding: 30px 30px 40px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+            margin-bottom: 30px;
+        }
+
+        .process-hero h1 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        .process-hero p {
+            font-size: 15px;
+            max-width: 700px;
+            line-height: 1.6;
+            opacity: 0.95;
+        }
+
+        .process-badges {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .process-badge {
+            background: rgba(255,255,255,0.18);
+            border-radius: 999px;
+            padding: 6px 14px;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .process-main-grid {
+            display: grid;
+            grid-template-columns: 3fr 2fr;
+            gap: 24px;
+            margin-bottom: 30px;
+        }
+
+        .process-card {
+            background: #fff;
+            border-radius: 10px;
+            padding: 20px 22px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+        }
+
+        .process-card h2 {
+            margin: 0 0 12px;
+            font-size: 18px;
+            color: #2c3e50;
+        }
+
+        .process-steps-timeline {
+            position: relative;
+            padding-left: 30px;
+        }
+
+        .process-step {
+            position: relative;
+            padding-left: 16px;
+            margin-bottom: 18px;
+        }
+
+        .process-step:last-child {
+            margin-bottom: 0;
+        }
+
+        .process-step::before {
+            content: "";
+            position: absolute;
+            left: -22px;
+            top: 4px;
+            width: 14px;
+            height: 14px;
+            border-radius: 50%;
+            background: #3498db;
+            box-shadow: 0 0 0 4px rgba(52,152,219,0.25);
+        }
+
+        .process-steps-timeline::before {
+            content: "";
+            position: absolute;
+            left: -16px;
+            top: 4px;
+            width: 2px;
+            height: 100%;
+            background: linear-gradient(#3498db, transparent);
+        }
+
+        .process-step-title {
+            font-weight: 600;
+            color: #2c3e50;
+            margin-bottom: 2px;
+        }
+
+        .process-step-meta {
+            font-size: 12px;
+            color: #7f8c8d;
+            margin-bottom: 6px;
+        }
+
+        .process-step-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-top: 4px;
+        }
+
+        .process-tag {
+            background: #ecf0f1;
+            color: #34495e;
+            border-radius: 999px;
+            padding: 3px 10px;
+            font-size: 11px;
+        }
+
+        .metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0,1fr));
+            gap: 12px;
+            margin-top: 10px;
+        }
+
+        .metric-chip {
+            background: #f4f6fb;
+            border-radius: 8px;
+            padding: 8px 10px;
+            font-size: 13px;
+        }
+
+        .metric-label {
+            display: block;
+            font-size: 11px;
+            text-transform: uppercase;
+            color: #95a5a6;
+            margin-bottom: 2px;
+        }
+
+        .metric-value {
+            font-weight: 600;
+            color: #2c3e50;
+        }
+
+        .roles-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0,1fr));
+            gap: 12px;
+            margin-top: 12px;
+        }
+
+        .role-card {
+            background: #f8fafc;
+            border-radius: 8px;
+            padding: 10px 12px;
+            font-size: 13px;
+        }
+
+        .role-title {
+            font-weight: 600;
+            margin-bottom: 4px;
+            color: #2c3e50;
+        }
+
+        .role-text {
+            color: #7f8c8d;
+        }
+
+        .bottom-grid {
+            display: grid;
+            grid-template-columns: 2fr 3fr;
+            gap: 24px;
+        }
+
+        .mini-title {
+            font-size: 13px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: #95a5a6;
+            margin-bottom: 8px;
+        }
+
+        .chip-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .chip {
+            background: #ecf0f1;
+            border-radius: 999px;
+            padding: 4px 10px;
+            font-size: 12px;
+            color: #34495e;
+        }
+
+        @media (max-width: 900px) {
+            .process-main-grid,
+            .bottom-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .roles-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .roles-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .process-hero {
+                padding: 24px 18px 30px;
+            }
+        }
+    </style>
+</head>
+<body class="process-page">
+    <div class="process-wrapper">
+        <section class="process-hero">
+            <h1>Processos Comerciais - SA Comunicação</h1>
+            <p>
+                Visão rápida e visual do processo comercial da SA Comunicação, do primeiro contato
+                com o lead até o pós-venda. Use esta página como mapa para entender onde cada
+                oportunidade está e qual é o próximo passo.
+            </p>
+            <div class="process-badges">
+                <span class="process-badge">Funil Completo</span>
+                <span class="process-badge">OOH / DOOH</span>
+                <span class="process-badge">Prospecção → Renovação</span>
+            </div>
+        </section>
+
+        <section class="process-main-grid">
+            <div class="process-card">
+                <h2>Fluxo do Funil de Vendas</h2>
+                <div class="process-steps-timeline">
+                    <div class="process-step">
+                        <div class="process-step-title">1. Prospecção</div>
+                        <div class="process-step-meta">Gerar oportunidades e leads qualificados</div>
+                        <div class="process-step-tags">
+                            <span class="process-tag">Pesquisa</span>
+                            <span class="process-tag">Listas de empresas</span>
+                            <span class="process-tag">Abordagem inicial</span>
+                        </div>
+                    </div>
+                    <div class="process-step">
+                        <div class="process-step-title">2. Qualificação (BANT)</div>
+                        <div class="process-step-meta">Validar se o lead tem perfil, necessidade e orçamento</div>
+                        <div class="process-step-tags">
+                            <span class="process-tag">Budget</span>
+                            <span class="process-tag">Authority</span>
+                            <span class="process-tag">Need</span>
+                            <span class="process-tag">Timing</span>
+                        </div>
+                    </div>
+                    <div class="process-step">
+                        <div class="process-step-title">3. Apresentação</div>
+                        <div class="process-step-meta">Mostrar a solução de mídia adequada ao cliente</div>
+                        <div class="process-step-tags">
+                            <span class="process-tag">Reunião</span>
+                            <span class="process-tag">SPIN Selling</span>
+                            <span class="process-tag">Proposta</span>
+                        </div>
+                    </div>
+                    <div class="process-step">
+                        <div class="process-step-title">4. Negociação</div>
+                        <div class="process-step-meta">Alinhar condições, tratar objeções e buscar ganha-ganha</div>
+                        <div class="process-step-tags">
+                            <span class="process-tag">Valor x Preço</span>
+                            <span class="process-tag">Condições</span>
+                        </div>
+                    </div>
+                    <div class="process-step">
+                        <div class="process-step-title">5. Fechamento</div>
+                        <div class="process-step-meta">Formalizar contrato e condições financeiras</div>
+                        <div class="process-step-tags">
+                            <span class="process-tag">Contrato</span>
+                            <span class="process-tag">Cronograma</span>
+                            <span class="process-tag">Pagamento</span>
+                        </div>
+                    </div>
+                    <div class="process-step">
+                        <div class="process-step-title">6. Onboarding</div>
+                        <div class="process-step-meta">Colocar a campanha no ar com qualidade</div>
+                        <div class="process-step-tags">
+                            <span class="process-tag">Materiais</span>
+                            <span class="process-tag">Produção</span>
+                            <span class="process-tag">Instalação</span>
+                        </div>
+                    </div>
+                    <div class="process-step">
+                        <div class="process-step-title">7. Pós-venda e Renovação</div>
+                        <div class="process-step-meta">Acompanhar resultados, renovar e expandir</div>
+                        <div class="process-step-tags">
+                            <span class="process-tag">Satisfação</span>
+                            <span class="process-tag">Renovação</span>
+                            <span class="process-tag">Upsell</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="process-card">
+                <h2>Métricas-Chave por Etapa</h2>
+                <div class="metrics-grid">
+                    <div class="metric-chip">
+                        <span class="metric-label">Prospecção → Qualificação</span>
+                        <span class="metric-value">40% de conversão</span>
+                    </div>
+                    <div class="metric-chip">
+                        <span class="metric-label">Qualificação → Apresentação</span>
+                        <span class="metric-value">60% de conversão</span>
+                    </div>
+                    <div class="metric-chip">
+                        <span class="metric-label">Apresentação → Negociação</span>
+                        <span class="metric-value">50% de conversão</span>
+                    </div>
+                    <div class="metric-chip">
+                        <span class="metric-label">Negociação → Fechamento</span>
+                        <span class="metric-value">40% de conversão</span>
+                    </div>
+                    <div class="metric-chip">
+                        <span class="metric-label">Fechamento → Onboarding</span>
+                        <span class="metric-value">95% de conversão</span>
+                    </div>
+                    <div class="metric-chip">
+                        <span class="metric-label">Onboarding → Pós-venda</span>
+                        <span class="metric-value">100% (todos em carteira)</span>
+                    </div>
+                </div>
+
+                <div style="margin-top:18px;">
+                    <div class="mini-title">Tempos Médios</div>
+                    <div class="metrics-grid">
+                        <div class="metric-chip">
+                            <span class="metric-label">Prospecção</span>
+                            <span class="metric-value">2–4h / semana</span>
+                        </div>
+                        <div class="metric-chip">
+                            <span class="metric-label">Qualificação</span>
+                            <span class="metric-value">15–30 min / lead</span>
+                        </div>
+                        <div class="metric-chip">
+                            <span class="metric-label">Apresentação</span>
+                            <span class="metric-value">30–60 min</span>
+                        </div>
+                        <div class="metric-chip">
+                            <span class="metric-label">Negociação</span>
+                            <span class="metric-value">1–3 dias</span>
+                        </div>
+                        <div class="metric-chip">
+                            <span class="metric-label">Fechamento</span>
+                            <span class="metric-value">1–2 dias</span>
+                        </div>
+                        <div class="metric-chip">
+                            <span class="metric-label">Onboarding</span>
+                            <span class="metric-value">3–7 dias</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="bottom-grid">
+            <div class="process-card">
+                <h2>Responsáveis por Etapa</h2>
+                <div class="roles-grid">
+                    <div class="role-card">
+                        <div class="role-title">Vendedora</div>
+                        <div class="role-text">
+                            Prospecção ativa, qualificação, apresentações, negociação,
+                            fechamento e relacionamento com clientes.
+                        </div>
+                    </div>
+                    <div class="role-card">
+                        <div class="role-title">Auxiliar de Vendas</div>
+                        <div class="role-text">
+                            Prospecção passiva, apoio na qualificação, organização de materiais
+                            e follow-ups.
+                        </div>
+                    </div>
+                    <div class="role-card">
+                        <div class="role-title">Escritório / Operação</div>
+                        <div class="role-text">
+                            Gestão de contratos, financeiro, documentação e suporte ao
+                            onboarding das campanhas.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="process-card">
+                <h2>Pontos de Atenção e Melhoria Contínua</h2>
+                <div class="mini-title">Revisão Semanal</div>
+                <div class="chip-row" style="margin-bottom:12px;">
+                    <span class="chip">Conversões por etapa</span>
+                    <span class="chip">Leads estagnados</span>
+                    <span class="chip">Qualidade dos leads</span>
+                </div>
+
+                <div class="mini-title">Revisão Mensal</div>
+                <div class="chip-row" style="margin-bottom:12px;">
+                    <span class="chip">Análise completa do funil</span>
+                    <span class="chip">Ajustes estratégicos</span>
+                    <span class="chip">Atualização de processos</span>
+                </div>
+
+                <div class="mini-title">Indicadores de Risco</div>
+                <div class="chip-row">
+                    <span class="chip">Leads sem avanço</span>
+                    <span class="chip">Propostas sem resposta</span>
+                    <span class="chip">Clientes sem contato</span>
+                    <span class="chip">Queda na taxa de renovação</span>
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
+

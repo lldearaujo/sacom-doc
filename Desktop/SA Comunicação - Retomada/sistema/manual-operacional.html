@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual Operacional - SA Comunicação</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body.doc-page {
+            background: #f5f7fb;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .doc-wrapper {
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 0 20px 40px;
+        }
+
+        .doc-hero {
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            color: #fff;
+            padding: 30px 30px 34px;
+            border-radius: 14px;
+            box-shadow: 0 10px 24px rgba(0,0,0,0.18);
+            margin-bottom: 30px;
+        }
+
+        .doc-hero h1 {
+            font-size: 28px;
+            margin-bottom: 8px;
+        }
+
+        .doc-hero p {
+            font-size: 15px;
+            max-width: 720px;
+            line-height: 1.6;
+            opacity: 0.95;
+        }
+
+        .doc-pills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 18px;
+        }
+
+        .pill {
+            background: rgba(255,255,255,0.2);
+            border-radius: 999px;
+            padding: 5px 12px;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+        }
+
+        .doc-grid {
+            display: grid;
+            grid-template-columns: 2fr 3fr;
+            gap: 24px;
+            margin-bottom: 26px;
+        }
+
+        .doc-card {
+            background: #fff;
+            border-radius: 10px;
+            padding: 18px 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+        }
+
+        .doc-card h2 {
+            font-size: 18px;
+            margin-bottom: 10px;
+            color: #2c3e50;
+        }
+
+        .doc-card p {
+            font-size: 14px;
+            color: #566573;
+            line-height: 1.6;
+            margin-bottom: 10px;
+        }
+
+        .doc-list {
+            list-style: none;
+            padding: 0;
+            margin: 10px 0 0;
+        }
+
+        .doc-list li {
+            font-size: 14px;
+            color: #34495e;
+            margin-bottom: 6px;
+            padding-left: 18px;
+            position: relative;
+        }
+
+        .doc-list li::before {
+            content: "•";
+            position: absolute;
+            left: 4px;
+            color: #3498db;
+        }
+
+        .doc-columns-3 {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0,1fr));
+            gap: 18px;
+        }
+
+        .mini-title {
+            font-size: 13px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: #95a5a6;
+            margin-bottom: 6px;
+        }
+
+        .chip-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .chip {
+            background: #ecf0f1;
+            border-radius: 999px;
+            padding: 4px 10px;
+            font-size: 12px;
+            color: #34495e;
+        }
+
+        @media (max-width: 960px) {
+            .doc-grid,
+            .doc-columns-3 {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body class="doc-page">
+    <div class="doc-wrapper">
+        <section class="doc-hero">
+            <h1>Manual Operacional - SA Comunicação</h1>
+            <p>
+                Visão geral de como a SA Comunicação opera comercialmente: processos, metodologias,
+                métricas, papéis da equipe e rotinas. Esta página é um atalho visual do manual completo.
+            </p>
+            <div class="doc-pills">
+                <span class="pill">Processos Comerciais</span>
+                <span class="pill">Métricas e KPIs</span>
+                <span class="pill">Rotinas de Execução</span>
+                <span class="pill">Pessoas e Papéis</span>
+            </div>
+        </section>
+
+        <section class="doc-grid">
+            <div class="doc-card">
+                <h2>Mapa dos Módulos do Manual</h2>
+                <ul class="doc-list">
+                    <li><strong>Processos Comerciais</strong> – Funil de vendas completo, atendimento, follow-up e retenção.</li>
+                    <li><strong>Metodologias</strong> – Como executar: prospecção, apresentação (SPIN), negociação (WIN‑WIN).</li>
+                    <li><strong>Métodos de Verificação</strong> – KPIs, dashboards, relatórios e checklists.</li>
+                    <li><strong>Mapeamento Organizacional</strong> – Funções, responsabilidades e plano de crescimento.</li>
+                    <li><strong>Estratégias Comerciais</strong> – Segmentação, ICPs, aquisição, retenção e upsell.</li>
+                    <li><strong>Ferramentas</strong> – Sistema web, planilhas, templates e checklists.</li>
+                </ul>
+            </div>
+
+            <div class="doc-card">
+                <h2>Rotina de Gestão</h2>
+                <div class="doc-columns-3">
+                    <div>
+                        <div class="mini-title">Diário</div>
+                        <ul class="doc-list">
+                            <li>Atualizar leads, clientes e contratos no sistema.</li>
+                            <li>Executar atividades de prospecção e follow‑up.</li>
+                            <li>Revisar rapidamente o dashboard.</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <div class="mini-title">Semanal</div>
+                        <ul class="doc-list">
+                            <li>Reunião rápida de equipe (resultados x metas).</li>
+                            <li>Revisar funil e oportunidades estagnadas.</li>
+                            <li>Planejar a semana seguinte.</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <div class="mini-title">Mensal</div>
+                        <ul class="doc-list">
+                            <li>Reunião de resultados do mês.</li>
+                            <li>Ajustar estratégias e metas.</li>
+                            <li>Atualizar processos e treinamentos.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="doc-card">
+            <h2>Papéis e Responsabilidades</h2>
+            <div class="doc-columns-3">
+                <div>
+                    <div class="mini-title">Vendedora</div>
+                    <p>Responsável pelo funil de vendas ponta a ponta: prospecção, qualificação,
+                    apresentação, negociação, fechamento e relacionamento.</p>
+                </div>
+                <div>
+                    <div class="mini-title">Auxiliar de Vendas</div>
+                    <p>Apoia na prospecção passiva, organização de dados, follow‑ups e preparação de materiais
+                    e propostas.</p>
+                </div>
+                <div>
+                    <div class="mini-title">Escritório / Admin</div>
+                    <p>Cuida de contratos, financeiro, organização de documentos e relatórios de apoio à gestão.</p>
+                </div>
+            </div>
+
+            <div style="margin-top:18px;">
+                <div class="mini-title">Indicadores-Chave Globais</div>
+                <div class="chip-row">
+                    <span class="chip">Receita Mensal x Meta</span>
+                    <span class="chip">Novos Clientes</span>
+                    <span class="chip">Taxa de Conversão Total</span>
+                    <span class="chip">Taxa de Renovação</span>
+                    <span class="chip">Pipeline Total</span>
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
+

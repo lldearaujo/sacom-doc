@@ -1,0 +1,141 @@
+{
+  "kpis": {
+    "receita": {
+      "nome": "Receita Mensal",
+      "tipo": "monetario",
+      "unidade": "R$",
+      "meta_mensal": 50000,
+      "meta_trimestral": 150000,
+      "meta_anual": 600000,
+      "prioridade": "alta"
+    },
+    "vendas": {
+      "nome": "Número de Vendas",
+      "tipo": "quantidade",
+      "unidade": "unidades",
+      "meta_mensal": 5,
+      "meta_trimestral": 15,
+      "meta_anual": 60,
+      "prioridade": "alta"
+    },
+    "ticket_medio": {
+      "nome": "Ticket Médio",
+      "tipo": "monetario",
+      "unidade": "R$",
+      "meta_mensal": 10000,
+      "prioridade": "media"
+    },
+    "novos_clientes": {
+      "nome": "Novos Clientes",
+      "tipo": "quantidade",
+      "unidade": "clientes",
+      "meta_mensal": 3,
+      "meta_trimestral": 10,
+      "meta_anual": 40,
+      "prioridade": "alta"
+    },
+    "taxa_conversao": {
+      "nome": "Taxa de Conversão",
+      "tipo": "percentual",
+      "unidade": "%",
+      "meta_mensal": 30,
+      "prioridade": "alta"
+    },
+    "taxa_renovacao": {
+      "nome": "Taxa de Renovação",
+      "tipo": "percentual",
+      "unidade": "%",
+      "meta_mensal": 70,
+      "prioridade": "alta"
+    },
+    "pipeline_total": {
+      "nome": "Pipeline Total",
+      "tipo": "monetario",
+      "unidade": "R$",
+      "meta_mensal": 100000,
+      "prioridade": "alta"
+    },
+    "taxa_qualificacao": {
+      "nome": "Taxa de Qualificação",
+      "tipo": "percentual",
+      "unidade": "%",
+      "meta_mensal": 40,
+      "prioridade": "media"
+    },
+    "tempo_medio_fechamento": {
+      "nome": "Tempo Médio de Fechamento",
+      "tipo": "tempo",
+      "unidade": "dias",
+      "meta_mensal": 30,
+      "prioridade": "media"
+    },
+    "satisfacao_cliente": {
+      "nome": "Satisfação do Cliente",
+      "tipo": "nota",
+      "unidade": "0-10",
+      "meta_mensal": 8,
+      "prioridade": "alta"
+    }
+  },
+  "funil": {
+    "etapas": [
+      {
+        "nome": "Leads Gerados",
+        "ordem": 1,
+        "meta_mensal": 50
+      },
+      {
+        "nome": "Leads Qualificados",
+        "ordem": 2,
+        "meta_mensal": 20,
+        "taxa_conversao_esperada": 40
+      },
+      {
+        "nome": "Propostas Enviadas",
+        "ordem": 3,
+        "meta_mensal": 15,
+        "taxa_conversao_esperada": 75
+      },
+      {
+        "nome": "Em Negociação",
+        "ordem": 4,
+        "meta_mensal": 10,
+        "taxa_conversao_esperada": 67
+      },
+      {
+        "nome": "Fechadas",
+        "ordem": 5,
+        "meta_mensal": 5,
+        "taxa_conversao_esperada": 50
+      }
+    ]
+  },
+  "alertas": {
+    "meta_em_risco": {
+      "ativo": true,
+      "percentual_minimo": 70,
+      "acao": "reuniao_emergencial"
+    },
+    "pipeline_baixo": {
+      "ativo": true,
+      "multiplicador_meta": 2,
+      "acao": "intensificar_prospeccao"
+    },
+    "conversao_baixa": {
+      "ativo": true,
+      "percentual_minimo": 20,
+      "acao": "revisar_processos"
+    },
+    "churn_alto": {
+      "ativo": true,
+      "percentual_maximo": 20,
+      "acao": "acoes_retencao"
+    }
+  },
+  "frequencia_revisao": {
+    "diaria": true,
+    "semanal": true,
+    "mensal": true,
+    "trimestral": true
+  }
+}
