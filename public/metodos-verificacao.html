@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Métodos de Verificação - SA Comunicação</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body.doc-page {
+            background: #f5f7fb;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .doc-wrapper {
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 0 20px 40px;
+        }
+
+        .doc-hero {
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            color: #fff;
+            padding: 28px 30px 34px;
+            border-radius: 14px;
+            box-shadow: 0 10px 24px rgba(0,0,0,0.18);
+            margin-bottom: 30px;
+        }
+
+        .doc-hero h1 {
+            font-size: 26px;
+            margin-bottom: 8px;
+        }
+
+        .doc-hero p {
+            font-size: 15px;
+            max-width: 720px;
+            line-height: 1.6;
+            opacity: 0.95;
+        }
+
+        .pill-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 16px;
+        }
+
+        .pill {
+            background: rgba(255,255,255,0.2);
+            border-radius: 999px;
+            padding: 5px 12px;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 2fr 3fr;
+            gap: 24px;
+            margin-bottom: 24px;
+        }
+
+        .card {
+            background: #fff;
+            border-radius: 10px;
+            padding: 18px 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+        }
+
+        .card h2 {
+            font-size: 18px;
+            margin-bottom: 10px;
+            color: #2c3e50;
+        }
+
+        .kpi-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0,1fr));
+            gap: 12px;
+        }
+
+        .kpi-chip {
+            background: #f4f6fb;
+            border-radius: 8px;
+            padding: 8px 10px;
+            font-size: 13px;
+        }
+
+        .kpi-label {
+            display: block;
+            font-size: 11px;
+            text-transform: uppercase;
+            color: #95a5a6;
+            margin-bottom: 2px;
+        }
+
+        .kpi-value {
+            font-weight: 600;
+            color: #2c3e50;
+        }
+
+        .mini-title {
+            font-size: 13px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: #95a5a6;
+            margin: 12px 0 6px;
+        }
+
+        .checklist {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            font-size: 14px;
+            color: #566573;
+        }
+
+        .checklist li {
+            margin-bottom: 6px;
+            padding-left: 20px;
+            position: relative;
+        }
+
+        .checklist li::before {
+            content: "✓";
+            position: absolute;
+            left: 2px;
+            color: #27ae60;
+            font-size: 12px;
+            top: 2px;
+        }
+
+        .chip-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .chip {
+            background: #ecf0f1;
+            border-radius: 999px;
+            padding: 4px 10px;
+            font-size: 12px;
+            color: #34495e;
+        }
+
+        @media (max-width: 960px) {
+            .grid-2 {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body class="doc-page">
+    <div class="doc-wrapper">
+        <section class="doc-hero">
+            <h1>Métodos de Verificação e Controle</h1>
+            <p>
+                Como acompanhar se o processo comercial está funcionando: KPIs, dashboards,
+                relatórios e checklists que fazem parte da rotina da SA Comunicação.
+            </p>
+            <div class="pill-row">
+                <span class="pill">KPIs Comerciais</span>
+                <span class="pill">Dashboard</span>
+                <span class="pill">Relatórios</span>
+                <span class="pill">Auditoria de Processos</span>
+            </div>
+        </section>
+
+        <section class="grid-2">
+            <div class="card">
+                <h2>KPIs Essenciais</h2>
+                <div class="kpi-grid">
+                    <div class="kpi-chip">
+                        <span class="kpi-label">Receita Mensal</span>
+                        <span class="kpi-value">R$ realizado x meta</span>
+                    </div>
+                    <div class="kpi-chip">
+                        <span class="kpi-label">Novos Clientes</span>
+                        <span class="kpi-value">Qtd. novos contratos</span>
+                    </div>
+                    <div class="kpi-chip">
+                        <span class="kpi-label">Taxa de Conversão</span>
+                        <span class="kpi-value">Propostas → Vendas</span>
+                    </div>
+                    <div class="kpi-chip">
+                        <span class="kpi-label">Taxa de Renovação</span>
+                        <span class="kpi-value">% clientes que renovam</span>
+                    </div>
+                    <div class="kpi-chip">
+                        <span class="kpi-label">Pipeline Total</span>
+                        <span class="kpi-value">Valor em negociação</span>
+                    </div>
+                    <div class="kpi-chip">
+                        <span class="kpi-label">Tempo Médio de Fechamento</span>
+                        <span class="kpi-value">Dias por venda</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Rotina de Verificação</h2>
+                <div class="mini-title">Diário</div>
+                <ul class="checklist">
+                    <li>Atualizar sistema com leads, propostas e contratos.</li>
+                    <li>Conferir vendas do dia e atividades realizadas.</li>
+                </ul>
+
+                <div class="mini-title">Semanal</div>
+                <ul class="checklist">
+                    <li>Revisar funil completo por etapa.</li>
+                    <li>Identificar gargalos e leads estagnados.</li>
+                    <li>Planejar ações corretivas da semana.</li>
+                </ul>
+
+                <div class="mini-title">Mensal</div>
+                <ul class="checklist">
+                    <li>Fechar relatório mensal de resultados.</li>
+                    <li>Comparar com metas e períodos anteriores.</li>
+                    <li>Ajustar metas, mix de produtos e estratégias.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Sinais de Alerta e Ações</h2>
+            <div class="mini-title">Alertas Automáticos Desejados</div>
+            <div class="chip-row" style="margin-bottom:10px;">
+                <span class="chip">Meta em risco (receita &lt; 70% da meta no fim do mês).</span>
+                <span class="chip">Pipeline insuficiente para bater a meta.</span>
+                <span class="chip">Queda na taxa de conversão.</span>
+                <span class="chip">Aumento do churn.</span>
+            </div>
+
+            <div class="mini-title">Respostas rápidas</div>
+            <div class="chip-row">
+                <span class="chip">Intensificar prospecção.</span>
+                <span class="chip">Reforçar follow‑up em leads quentes.</span>
+                <span class="chip">Revisar argumentos de valor e apresentação.</span>
+                <span class="chip">Ações de retenção para clientes em risco.</span>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
+

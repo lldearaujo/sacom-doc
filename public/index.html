@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SA Comunicação - Sistema de Gestão de Vendas</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Bibliotecas para geração de PDF no navegador -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>SA Comunicação - Biblioteca de Documentos</h1>
+            <nav>
+                <button class="nav-btn active" data-page="documentos">Documentos</button>
+            </nav>
+        </header>
+
+        <main>
+            <!-- Documentos -->
+            <section id="documentos" class="page active">
+                <h2>Documentação e Recursos</h2>
+                <div class="toolbar">
+                    <input type="text" id="search-docs" placeholder="Buscar documentos..." onkeyup="filterDocuments()">
+                    <select id="filter-category" onchange="filterDocuments()">
+                        <option value="all">Todas as Categorias</option>
+                        <option value="processos">Processos</option>
+                        <option value="metodologias">Metodologias</option>
+                        <option value="verificacao">Verificação</option>
+                        <option value="estrategias">Estratégias</option>
+                        <option value="organizacional">Organizacional</option>
+                        <option value="templates">Templates</option>
+                        <option value="guias">Guias</option>
+                    </select>
+                </div>
+                
+                <h3>Documentos</h3>
+                <div class="docs-grid" id="docs-grid-docs"></div>
+
+                <h3 style="margin-top:32px;">Recursos (modelos e checklists)</h3>
+                <div class="docs-grid" id="docs-grid-recursos"></div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Modals -->
+    <div id="modal-overlay" class="modal-overlay" onclick="closeModal()">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

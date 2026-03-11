@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Metodologias de Execução - SA Comunicação</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body.doc-page {
+            background: #f5f7fb;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .doc-wrapper {
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 0 20px 40px;
+        }
+
+        .doc-hero {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: #fff;
+            padding: 30px 30px 34px;
+            border-radius: 14px;
+            box-shadow: 0 10px 24px rgba(0,0,0,0.18);
+            margin-bottom: 30px;
+        }
+
+        .doc-hero h1 {
+            font-size: 26px;
+            margin-bottom: 8px;
+        }
+
+        .doc-hero p {
+            font-size: 15px;
+            max-width: 720px;
+            line-height: 1.6;
+            opacity: 0.95;
+        }
+
+        .pill-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 16px;
+        }
+
+        .pill {
+            background: rgba(255,255,255,0.2);
+            border-radius: 999px;
+            padding: 5px 12px;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+        }
+
+        .method-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0,1fr));
+            gap: 18px;
+            margin-bottom: 26px;
+        }
+
+        .method-card {
+            background: #fff;
+            border-radius: 10px;
+            padding: 16px 18px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+        }
+
+        .method-title {
+            font-size: 17px;
+            font-weight: 600;
+            color: #2c3e50;
+            margin-bottom: 4px;
+        }
+
+        .method-sub {
+            font-size: 12px;
+            color: #f06292;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            margin-bottom: 10px;
+        }
+
+        .method-card ul {
+            margin: 0;
+            padding-left: 18px;
+            font-size: 13px;
+            color: #566573;
+            line-height: 1.5;
+        }
+
+        .section-card {
+            background: #fff;
+            border-radius: 10px;
+            padding: 18px 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+            margin-bottom: 20px;
+        }
+
+        .section-card h2 {
+            font-size: 18px;
+            margin-bottom: 8px;
+            color: #2c3e50;
+        }
+
+        .mini-title {
+            font-size: 13px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: #95a5a6;
+            margin: 12px 0 6px;
+        }
+
+        .chip-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .chip {
+            background: #ecf0f1;
+            border-radius: 999px;
+            padding: 4px 10px;
+            font-size: 12px;
+            color: #34495e;
+        }
+
+        @media (max-width: 960px) {
+            .method-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 720px) {
+            .method-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body class="doc-page">
+    <div class="doc-wrapper">
+        <section class="doc-hero">
+            <h1>Metodologias de Execução</h1>
+            <p>
+                Como executar, na prática, cada etapa do processo comercial: da prospecção à negociação
+                e follow‑up. Esta visão rápida resume os frameworks usados pela SA Comunicação.
+            </p>
+            <div class="pill-row">
+                <span class="pill">Prospecção Estruturada</span>
+                <span class="pill">SPIN Selling</span>
+                <span class="pill">Negociação WIN‑WIN</span>
+                <span class="pill">Follow‑up Inteligente</span>
+            </div>
+        </section>
+
+        <section class="method-grid">
+            <div class="method-card">
+                <div class="method-title">Prospecção</div>
+                <div class="method-sub">Fontes de leads</div>
+                <ul>
+                    <li>Mapeamento territorial e por segmento.</li>
+                    <li>Pesquisa online e redes sociais.</li>
+                    <li>Indicações e parcerias.</li>
+                    <li>Eventos, feiras e observação de oportunidades.</li>
+                </ul>
+            </div>
+            <div class="method-card">
+                <div class="method-title">Qualificação (BANT)</div>
+                <div class="method-sub">Perfil ideal</div>
+                <ul>
+                    <li>Budget: orçamento mínimo para mídia OOH/DOOH.</li>
+                    <li>Authority: falar com o decisor.</li>
+                    <li>Need: necessidade real de visibilidade.</li>
+                    <li>Timing: quando quer começar a campanha.</li>
+                </ul>
+            </div>
+            <div class="method-card">
+                <div class="method-title">Apresentação (SPIN)</div>
+                <div class="method-sub">Condução da reunião</div>
+                <ul>
+                    <li>Situação: entender o contexto atual.</li>
+                    <li>Problema: dores de marketing e visibilidade.</li>
+                    <li>Implicação: impacto de não resolver.</li>
+                    <li>Need‑payoff: benefícios da solução proposta.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section-card">
+            <h2>Negociação e Fechamento</h2>
+            <div class="mini-title">Framework WIN‑WIN</div>
+            <ul>
+                <li>Preparar objetivos mínimo e ideal antes da conversa.</li>
+                <li>Ouvir ativamente as objeções e interesses do cliente.</li>
+                <li>Focar em valor e resultado, não só em preço.</li>
+                <li>Apresentar opções e buscar solução em conjunto.</li>
+            </ul>
+
+            <div class="mini-title">Objeções Mais Comuns</div>
+            <div class="chip-row">
+                <span class="chip">“Está caro” → Focar em alcance e ROI.</span>
+                <span class="chip">“Preciso pensar” → Entender o que falta.</span>
+                <span class="chip">“Já tenho fornecedor” → Mostrar diferenciais.</span>
+                <span class="chip">“Sem orçamento agora” → Ajustar timing e formato.</span>
+            </div>
+        </section>
+
+        <section class="section-card">
+            <h2>Follow‑up Inteligente</h2>
+            <div class="mini-title">Frequências sugeridas</div>
+            <ul>
+                <li><strong>Leads quentes:</strong> a cada 2–3 dias até decisão.</li>
+                <li><strong>Leads mornos:</strong> semanal, com conteúdo e cases.</li>
+                <li><strong>Leads frios:</strong> quinzenal, mantendo relacionamento.</li>
+                <li><strong>Clientes ativos:</strong> contato mensal focado em resultado.</li>
+            </ul>
+
+            <div class="mini-title">Exemplos de mensagens</div>
+            <div class="chip-row">
+                <span class="chip">Confirmação de recebimento da proposta (24h).</span>
+                <span class="chip">Oferta de esclarecimento (48h).</span>
+                <span class="chip">Reagendar conversa (7 dias).</span>
+                <span class="chip">Check‑in de satisfação pós‑ativação.</span>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
+
